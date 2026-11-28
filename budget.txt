@@ -1,2 +1,6 @@
+<<<<<<< HEAD
 Monthly Budget : 4200
+=======
+Monthly Budget : 4000
+>>>>>>> main
 Savings Goal : 1200
